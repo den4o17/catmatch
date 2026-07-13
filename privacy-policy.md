@@ -71,5 +71,5 @@ use of the app after an update constitutes acceptance of the revised policy.
 If you have any questions about this Privacy Policy, contact:
 
 **Denis Ivanov**
-Email: [YOUR CONTACT EMAIL]
+Email: den4o2011@gmail.com
 Website: https://gmaproject.ru
