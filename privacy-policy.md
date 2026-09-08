@@ -1,6 +1,6 @@
 # Privacy Policy — Cat Match
 
-**Last updated: July 13, 2026**
+**Last updated: September 8, 2026**
 
 This Privacy Policy explains how the mobile game **Cat Match** ("the app", "we",
 "us") handles information. Cat Match is developed by **Denis Ivanov**
@@ -8,57 +8,86 @@ This Privacy Policy explains how the mobile game **Cat Match** ("the app", "we",
 
 ## Short version
 
-**Cat Match does not collect, store, transmit, or share any personal data.**
-There are no accounts, no analytics, no advertising, and no tracking. Everything
-you do in the game stays on your device.
+**Cat Match does not ask for, store, or share any personal data.** There are no
+accounts, no advertising, and no cross-app tracking. Starting with version 1.0.1
+the app sends **anonymous usage statistics** (for example, which level was
+started or cleared) to Google Firebase Analytics so we can see where players get
+stuck and improve the game. This data cannot be used to identify you.
 
 ## Information we collect
 
-**None.** We do not collect any personal information about you.
+### Stored on your device only
 
-The app saves your **game progress and settings** (such as unlocked levels, star
-ratings, chosen language, and sound/music preferences) **locally on your device**
-using the operating system's standard on-device storage. This information:
+The app saves your **game progress and settings** (unlocked levels, star ratings,
+chosen language, sound/music preferences) **locally on your device** using the
+operating system's standard on-device storage. This information never leaves your
+device and is not linked to your identity.
 
-- never leaves your device;
-- is not sent to us or to any third party;
-- is not accessible to us in any form;
-- is not linked to your identity.
+### Anonymous usage statistics (Firebase Analytics)
+
+The app uses **Google Firebase Analytics** to collect anonymous, aggregated usage
+data:
+
+- gameplay events: a level was opened, started, cleared, failed, or left, together
+  with the level number, the time spent, the stars earned and the number of times
+  a cat was ignored;
+- interface events: the "How to play" screen was opened, a setting (language,
+  sound, music) was changed, the rating prompt was shown or tapped;
+- standard Firebase information: app version, device model and operating system
+  version, UI language, country derived from the IP address, session start and
+  duration, and a **random app-instance identifier** that is reset when you
+  reinstall the app.
+
+We do **not** collect your name, e-mail address, contacts, precise location,
+photos, or anything you type. We do **not** use the advertising identifier
+(IDFA / Android Advertising ID) and do not use the data for advertising or for
+tracking you across other apps or websites.
+
+Firebase Analytics is provided by Google LLC. Google processes this data on our
+behalf under its own terms: https://firebase.google.com/support/privacy and
+https://policies.google.com/privacy.
 
 ## Third-party services
 
-Cat Match contains **no third-party SDKs**, no analytics services, no advertising
-networks, and no social-media integrations. No third party receives any data
-through the app.
+The only third-party service integrated in the app is **Google Firebase
+Analytics** described above. There are no advertising networks and no social-media
+integrations. When you accept the optional in-game invitation to rate the game,
+the operating system's own store rating dialog is shown; that interaction is
+handled by Apple or Google under their respective privacy policies.
 
 ## Network access
 
-Cat Match is designed to run **fully offline** and makes no network requests to
-deliver the game. The only exception is the optional "developer website" link in
-the app's settings: tapping it opens the address `https://gmaproject.ru` in your
-device's own web browser. No personal data is transmitted when you do this.
+Cat Match runs **fully offline** for gameplay. Network access is used only to send
+the anonymous usage statistics described above (queued locally and sent when a
+connection is available) and, if you tap the optional "developer website" link in
+the settings, to open `https://gmaproject.ru` in your device's own web browser.
 
 ## Children's privacy
 
-Cat Match is suitable for all ages and is rated accordingly on the app stores.
-Because the app collects **no data whatsoever**, it does not knowingly collect
-personal information from children, and it complies with children's privacy
-regulations (such as COPPA and GDPR-K) by design.
+Cat Match is suitable for all ages and is rated accordingly on the app stores. We
+do not knowingly collect personal information from children. The usage statistics
+we collect are anonymous, do not include personal information, and are not used
+for advertising, in line with children's privacy regulations such as COPPA and
+GDPR-K.
 
 ## Data security and retention
 
-Since no data is collected or transmitted, there is nothing for us to secure,
-store, or retain on any server. Your local game data remains on your device under
-the protection of your device's operating system.
+Anonymous usage statistics are stored by Google Firebase on our behalf. We keep
+event data for up to **14 months**, after which it is automatically deleted; only
+aggregated reports remain. Your local game data stays on your device under the
+protection of your device's operating system.
 
 ## Your choices and rights
 
-You are always in control of your local game data:
-
-- **Deleting it:** removing (uninstalling) the app deletes all locally stored
-  progress and settings from your device.
-- Because we hold no data about you, there is nothing for us to access, correct,
-  export, or delete on your behalf.
+- **Deleting local data:** uninstalling the app deletes all locally stored progress
+  and settings from your device.
+- **Resetting the analytics identifier:** uninstalling and reinstalling the app
+  generates a new random app-instance identifier; data collected before cannot be
+  linked to the new one.
+- **iOS "Allow Apps to Request to Track"** and Android "Delete advertising ID"
+  settings are respected, although the app does not use those identifiers.
+- Because the statistics are anonymous, we cannot look up, correct, or export data
+  about a specific person. If you have a request or concern, contact us below.
 
 ## Changes to this policy
 
